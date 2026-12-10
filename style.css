@@ -1,0 +1,36 @@
+:root{--ink:#14110f;--paper:#f4ede2;--muted:#b9ad9c;--gold:#e0a95a;--card:#1f1a17;--line:#3a312a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.6 'Source Serif 4',Georgia,serif}
+a{color:var(--gold)}a:hover{color:#ffd08a}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .4em}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:.02em}h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}h3{font-size:1.35rem}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(20,17,15,.94);backdrop-filter:blur(6px);z-index:5}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--paper);text-decoration:none;letter-spacing:.08em}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}nav a:hover,nav a.on{color:var(--paper)}
+.hero{padding:80px 0 56px;text-align:center;background:radial-gradient(ellipse at top,#3a2414 0%,var(--ink) 65%)}
+.hero p.lede{max-width:680px;margin:0 auto 28px;color:var(--muted);font-size:1.15rem}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--gold);color:#1a120a;text-decoration:none;font-weight:600;font-family:system-ui,sans-serif;font-size:.95rem;margin:4px}
+.btn:hover{color:#1a120a;background:#f0c07a}.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.kicker{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;color:var(--gold);margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:26px}
+.book{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--paper)}
+.cover{aspect-ratio:5/8;width:100%;object-fit:cover;border-radius:6px;background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .2s;display:block}
+.cover.sq{object-fit:contain;background:#0d0b0a}
+.book:hover .cover{transform:translateY(-4px)}
+.ph{aspect-ratio:5/8;width:100%;border-radius:6px;background:linear-gradient(160deg,#2b211a,#120f0d);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--gold)}
+.meta{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted)}
+.tag{align-self:flex-start;display:inline-block;font-family:system-ui,sans-serif;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.live{border-color:#5d7a4a;color:#a9d48f}.tag.soon{border-color:#7a5d3a;color:var(--gold)}
+.series-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:22px}
+.series-card{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--paper)}
+.series-card:hover{border-color:var(--gold)}.series-card p{margin:.3em 0;color:var(--muted)}
+.entry{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:30px 0;border-top:1px solid var(--line)}
+.entry:first-child{border-top:0}.entry p{color:#ddd3c4;margin:.6em 0}
+details summary{cursor:pointer;color:var(--gold);font-family:system-ui,sans-serif;font-size:.9rem}
+ol li{margin:.2em 0}
+footer{border-top:1px solid var(--line);padding:36px 0 50px;color:var(--muted);font-family:system-ui,sans-serif;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:640px){.series-card{grid-template-columns:100px 1fr}.series-list{grid-template-columns:1fr}.entry{grid-template-columns:120px 1fr;gap:18px}nav a{margin-left:12px}.grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px}}
